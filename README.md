@@ -79,8 +79,8 @@ Projekt je razvijen kao dio kolegija **Programiranje za Web (SIT UNIZD)**.
 
 1. Kloniraj repozitorij:
    ```bash
-   git clone https://github.com/jtoric/pzwpred2.git
-   cd pzwpred2
+   git clone https://github.com/jtoric/pzw-unizd-oglasnik.git
+   cd pzw-unizd-oglasnik
    ```
 
 2. Kreiraj virtualno okruženje i instaliraj pakete:
